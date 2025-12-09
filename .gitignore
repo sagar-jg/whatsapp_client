@@ -1,0 +1,12 @@
+*.pyc
+*.egg-info
+*.swp
+*.swo
+.DS_Store
+__pycache__
+*.py[cod]
+node_modules/
+build/
+dist/
+.vscode/
+*.log
