@@ -6,8 +6,8 @@
  * @version 2.0.0 (Two-App Architecture)
  */
 
-// Add WhatsApp Call button to Lead form
-frappe.ui.form.on('Lead', {
+// Add WhatsApp Call button to CRM Lead form
+frappe.ui.form.on('CRM Lead', {
 	refresh: function(frm) {
 		// Check if phone number exists
 		if (frm.doc.phone || frm.doc.mobile_no) {
@@ -21,7 +21,7 @@ frappe.ui.form.on('Lead', {
 
 				// Show call dialog popup
 				window.whatsappCallInterface.showCallDialog(phoneNumber, {
-					doctype: 'Lead',
+					doctype: 'CRM Lead',
 					docname: frm.doc.name,
 					lead_name: frm.doc.lead_name,
 					metadata: {

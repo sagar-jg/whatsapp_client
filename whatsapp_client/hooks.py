@@ -26,8 +26,8 @@ app_include_js = [
 
 # include js in doctype views
 doctype_js = {
-	"Lead": "public/js/lead_button.js",
-	"Contact": "public/js/contact_button.js"
+	"CRM Lead": "public/js/call-button.js",
+	"Contact": "public/js/call-button.js"
 }
 
 # Installation
