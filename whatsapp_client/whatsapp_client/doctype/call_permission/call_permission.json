@@ -1,0 +1,182 @@
+{
+ "actions": [],
+ "autoname": "format:PERM-{user}-{####}",
+ "creation": "2025-12-10 00:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user_section",
+  "user",
+  "user_name",
+  "column_break_1",
+  "enabled",
+  "permission_details_section",
+  "can_make_calls",
+  "can_receive_calls",
+  "column_break_2",
+  "max_daily_calls",
+  "max_call_duration",
+  "restrictions_section",
+  "allowed_countries",
+  "blocked_numbers",
+  "metadata_section",
+  "synced_from_backend",
+  "backend_permission_id",
+  "column_break_3",
+  "last_synced"
+ ],
+ "fields": [
+  {
+   "fieldname": "user_section",
+   "fieldtype": "Section Break",
+   "label": "User Information"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "user_name",
+   "fieldtype": "Data",
+   "label": "User Name",
+   "fetch_from": "user.full_name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "default": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "permission_details_section",
+   "fieldtype": "Section Break",
+   "label": "Permissions"
+  },
+  {
+   "fieldname": "can_make_calls",
+   "fieldtype": "Check",
+   "label": "Can Make Calls",
+   "default": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "can_receive_calls",
+   "fieldtype": "Check",
+   "label": "Can Receive Calls",
+   "default": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "max_daily_calls",
+   "fieldtype": "Int",
+   "label": "Max Daily Calls",
+   "default": 100,
+   "description": "Maximum number of calls per day (0 = unlimited)"
+  },
+  {
+   "fieldname": "max_call_duration",
+   "fieldtype": "Int",
+   "label": "Max Call Duration (minutes)",
+   "default": 60,
+   "description": "Maximum call duration in minutes (0 = unlimited)"
+  },
+  {
+   "fieldname": "restrictions_section",
+   "fieldtype": "Section Break",
+   "label": "Restrictions"
+  },
+  {
+   "fieldname": "allowed_countries",
+   "fieldtype": "Small Text",
+   "label": "Allowed Countries",
+   "description": "Comma-separated country codes (e.g., US,IN,GB). Leave empty for all countries."
+  },
+  {
+   "fieldname": "blocked_numbers",
+   "fieldtype": "Small Text",
+   "label": "Blocked Numbers",
+   "description": "Comma-separated phone numbers to block"
+  },
+  {
+   "fieldname": "metadata_section",
+   "fieldtype": "Section Break",
+   "label": "Sync Information",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "synced_from_backend",
+   "fieldtype": "Check",
+   "label": "Synced from Backend",
+   "default": 0,
+   "read_only": 1
+  },
+  {
+   "fieldname": "backend_permission_id",
+   "fieldtype": "Data",
+   "label": "Backend Permission ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_synced",
+   "fieldtype": "Datetime",
+   "label": "Last Synced",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2025-12-10 00:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "WhatsApp Client",
+ "name": "Call Permission",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "Sales User",
+   "share": 0,
+   "write": 0
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "user",
+ "track_changes": 1
+}
