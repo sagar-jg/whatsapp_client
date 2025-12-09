@@ -1,0 +1,173 @@
+{
+ "actions": [],
+ "creation": "2025-12-09 23:45:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "backend_connection_section",
+  "backend_url",
+  "api_key",
+  "column_break_1",
+  "connection_status",
+  "last_sync",
+  "waba_connection_section",
+  "waba_status",
+  "waba_phone",
+  "waba_business_name",
+  "column_break_2",
+  "waba_quality_rating",
+  "messaging_limit",
+  "usage_section",
+  "calls_made",
+  "messages_sent",
+  "ui_preferences_section",
+  "enable_call_history",
+  "enable_call_recording",
+  "show_call_duration"
+ ],
+ "fields": [
+  {
+   "fieldname": "backend_connection_section",
+   "fieldtype": "Section Break",
+   "label": "Backend Connection"
+  },
+  {
+   "fieldname": "backend_url",
+   "fieldtype": "Data",
+   "label": "Backend URL",
+   "reqd": 1,
+   "description": "Your WhatsApp Calling backend URL (e.g., https://api.yourvendor.com)",
+   "default": "http://localhost:8000"
+  },
+  {
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "API Key",
+   "reqd": 1,
+   "description": "API key provided by your vendor (format: sk_live_xxx)"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "connection_status",
+   "fieldtype": "Select",
+   "label": "Connection Status",
+   "options": "Not Connected\nConnected\nError",
+   "read_only": 1,
+   "default": "Not Connected"
+  },
+  {
+   "fieldname": "last_sync",
+   "fieldtype": "Datetime",
+   "label": "Last Synced",
+   "read_only": 1
+  },
+  {
+   "fieldname": "waba_connection_section",
+   "fieldtype": "Section Break",
+   "label": "WhatsApp Business Account"
+  },
+  {
+   "fieldname": "waba_status",
+   "fieldtype": "Select",
+   "label": "WABA Status",
+   "options": "Not Connected\nConnected\nError",
+   "read_only": 1,
+   "default": "Not Connected"
+  },
+  {
+   "fieldname": "waba_phone",
+   "fieldtype": "Data",
+   "label": "Phone Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "waba_business_name",
+   "fieldtype": "Data",
+   "label": "Business Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "waba_quality_rating",
+   "fieldtype": "Data",
+   "label": "Quality Rating",
+   "read_only": 1
+  },
+  {
+   "fieldname": "messaging_limit",
+   "fieldtype": "Data",
+   "label": "Messaging Limit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_section",
+   "fieldtype": "Section Break",
+   "label": "Usage Statistics"
+  },
+  {
+   "fieldname": "calls_made",
+   "fieldtype": "Int",
+   "label": "Calls Made",
+   "read_only": 1,
+   "default": 0
+  },
+  {
+   "fieldname": "messages_sent",
+   "fieldtype": "Int",
+   "label": "Messages Sent",
+   "read_only": 1,
+   "default": 0
+  },
+  {
+   "fieldname": "ui_preferences_section",
+   "fieldtype": "Section Break",
+   "label": "UI Preferences"
+  },
+  {
+   "fieldname": "enable_call_history",
+   "fieldtype": "Check",
+   "label": "Enable Call History",
+   "default": 1
+  },
+  {
+   "fieldname": "enable_call_recording",
+   "fieldtype": "Check",
+   "label": "Enable Call Recording",
+   "default": 0
+  },
+  {
+   "fieldname": "show_call_duration",
+   "fieldtype": "Check",
+   "label": "Show Call Duration",
+   "default": 1
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-12-09 23:45:00.000000",
+ "modified_by": "Administrator",
+ "module": "WhatsApp Client",
+ "name": "WhatsApp Client Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
